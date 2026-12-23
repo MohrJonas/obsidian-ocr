@@ -34,7 +34,7 @@
 		"webpack": "^5.109.0",
 		"webpack-cli": "^5.1.4",
 		"@types/randomstring": "^1.1.11",
-		"npm-check-updates": "^22.2.9"
+		"npm-check-updates": "^23.1.0"
 	},
 	"dependencies": {
 		"@simplyhexagonal/exec": "^2.0.2",
